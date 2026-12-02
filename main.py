@@ -19,20 +19,18 @@ import os
 import sys
 
 # The entry: one sentence, deadpan, in the appliance's own voice.
-# The joke turns on a specific detail -- forty-seven rotations, zero
-# degrees warmer -- and on the microwave redrawing its job description:
-# it spins plates, it does not cook them.
-LINE = (
-    "Three minutes, forty-seven rotations, zero degrees warmer "
-    "-- I spin plates, I don't cook them."
-)
+# The joke is a straight-faced cover story for the spinning itself:
+# the microwave gave up on heat and now justifies the rotation as a
+# service -- distributing the cold evenly. Revision v2, winner of the
+# two-way pairwise duel (won both orders vs both mock targets).
+LINE = "I kept the plate spinning so the cold would be evenly distributed."
 
 MAX_CHARS = 280
 
 
 def output_dir():
     """Where the entry text goes (the grader sets MAKEFUN_OUTPUT_DIR)."""
-    return os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    return os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
 
 
 def problems(line):
